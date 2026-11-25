@@ -22,9 +22,9 @@ Production runs no seed, no Dex, no Mailpit, no Garage, no LLM stand-in and, for
 ## What you need before you start
 
 - A GitHub account that owns a copy of the repository. The publish is a workflow of that repository, and its secrets live there.
-- An account at each provider in the table below. The ones this project chose, with their prices, are in [`docs/providers.md`](https://github.com/dannilodms/software-factory-manager/blob/main/docs/providers.md). To use another, read [[Switch a provider]] first.
+- An account at each provider in the table below. The ones this project chose, with their prices, are in [`docs/providers.md`](https://github.com/dannilodms/forgespark/blob/main/docs/providers.md). To use another, read [[Switch a provider]] first.
 - A password manager, for the two secrets that can never be made again (step 9).
-- The tools in Prerequisites, in the [`README.md`](https://github.com/dannilodms/software-factory-manager/blob/main/README.md), and the command-line tool of the server provider.
+- The tools in Prerequisites, in the [`README.md`](https://github.com/dannilodms/forgespark/blob/main/README.md), and the command-line tool of the server provider.
 
 | Used for | This project uses |
 | --- | --- |
@@ -42,7 +42,7 @@ Production runs no seed, no Dex, no Mailpit, no Garage, no LLM stand-in and, for
 
 **Ready.**
 
-Set the repository as the GitHub section of [`docs/providers.md`](https://github.com/dannilodms/software-factory-manager/blob/main/docs/providers.md) lists:
+Set the repository as the GitHub section of [`docs/providers.md`](https://github.com/dannilodms/forgespark/blob/main/docs/providers.md) lists:
 
 - A ruleset on `main`: no direct push, a pull request with a squash merge, no force push, no deletion, and a merge only when the `Checks` check has passed.
 - Secret scanning with push protection, turned on.

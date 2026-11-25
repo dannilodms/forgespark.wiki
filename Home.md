@@ -1,4 +1,4 @@
-# My Software Factory Manager wiki
+# ForgeSpark wiki
 
 This wiki teaches two things:
 
@@ -23,12 +23,12 @@ This wiki explains how to do things. The repository says what is true and why:
 
 | What | Where |
 | --- | --- |
-| Every outside service, why it was chosen, what it costs and what is set there | [`docs/providers.md`](https://github.com/dannilodms/software-factory-manager/blob/main/docs/providers.md) |
-| What each environment runs, the servers, secrets and backup | Environments, in [`CODING_STANDARDS.md`](https://github.com/dannilodms/software-factory-manager/blob/main/CODING_STANDARDS.md) |
-| How a change reaches `main` and the servers | Pipeline, in [`CODING_STANDARDS.md`](https://github.com/dannilodms/software-factory-manager/blob/main/CODING_STANDARDS.md) |
-| The reasons behind the environments | [ADR-0019](https://github.com/dannilodms/software-factory-manager/blob/main/docs/adr/0019-three-environments-with-staging-on-a-server-created-on-demand.md) |
-| The reasons behind backup and production files | [ADR-0020](https://github.com/dannilodms/software-factory-manager/blob/main/docs/adr/0020-postgresql-backed-up-by-pgbackrest-and-production-files-in-backblaze-b2.md) |
-| Build, configuration and local development | [`README.md`](https://github.com/dannilodms/software-factory-manager/blob/main/README.md) |
+| Every outside service, why it was chosen, what it costs and what is set there | [`docs/providers.md`](https://github.com/dannilodms/forgespark/blob/main/docs/providers.md) |
+| What each environment runs, the servers, secrets and backup | Environments, in [`CODING_STANDARDS.md`](https://github.com/dannilodms/forgespark/blob/main/CODING_STANDARDS.md) |
+| How a change reaches `main` and the servers | Pipeline, in [`CODING_STANDARDS.md`](https://github.com/dannilodms/forgespark/blob/main/CODING_STANDARDS.md) |
+| The reasons behind the environments | [ADR-0019](https://github.com/dannilodms/forgespark/blob/main/docs/adr/0019-three-environments-with-staging-on-a-server-created-on-demand.md) |
+| The reasons behind backup and production files | [ADR-0020](https://github.com/dannilodms/forgespark/blob/main/docs/adr/0020-postgresql-backed-up-by-pgbackrest-and-production-files-in-backblaze-b2.md) |
+| Build, configuration and local development | [`README.md`](https://github.com/dannilodms/forgespark/blob/main/README.md) |
 
 When this wiki and the repository disagree, the repository is right and the wiki is fixed.
 
@@ -41,5 +41,5 @@ When this wiki and the repository disagree, the repository is right and the wiki
 The wiki is a Git repository of its own:
 
 ```
-git clone https://github.com/dannilodms/software-factory-manager.wiki.git
+git clone https://github.com/dannilodms/forgespark.wiki.git
 ```
